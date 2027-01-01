@@ -27,7 +27,7 @@ def scaledSkin(skin):
 	def scaleNumbers(match):
 		return match[1] + sub(r"\d+", lambda number: str(round(int(number[0]) * factor)), match[2])
 
-	skin = sub(r'(\b(?:position|size|itemHeight|borderWidth|font)="(?:\w+;)?)([^"]*)', scaleNumbers, skin)
+	skin = sub(r'(\b(?:position|size|itemHeight|borderWidth|colposition|font)="(?:\w+;)?)([^"]*)', scaleNumbers, skin)
 	return skin.replace("<screen ", f'<screen resolution="{desktop.width()},{desktop.height()}" ', 1)
 
 
