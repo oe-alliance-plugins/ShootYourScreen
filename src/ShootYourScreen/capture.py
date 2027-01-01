@@ -3,19 +3,19 @@ from os.path import basename, dirname, exists
 from shlex import quote
 from shutil import copyfile
 from time import monotonic
+
 from enigma import eActionMap, eConsoleAppContainer, eTimer, getDesktop
 
-from Screens.MessageBox import MessageBox
 from ServiceReference import ServiceReference
+from Screens.MessageBox import MessageBox
 from Tools.Notifications import AddNotification
 
 from . import _
 from .pip import pipArea, pipCommand
 from .settings import LONG_ONLY_BUTTONS, settings, writableFolder
-from .tools import cleanName, isComplete, pillowText, removeFile, removeOldest, runInThread, screenLocked, sizeText, uniquePath
+from .tools import GRAB, cleanName, isComplete, pillowText, removeFile, removeOldest, runInThread, screenLocked, sizeText, uniquePath
 from .video import screenRecorder
 
-GRAB = "/usr/bin/grab"
 LCD_DUMP = "/tmp/lcd.png"  # Written by enigma2.
 EXTENSIONS = {"": ".bmp", "-j": ".jpg", "-p": ".png"}
 MODE_ALL = "all"
@@ -77,6 +77,7 @@ class ScreenshotCapture:
 		self.job = None
 		self.container = None
 		self.feedback = None
+		self.message = None
 		self.timer = eTimer()
 		self.timer.callback.append(self.grab)
 		self.lcdTimer = eTimer()
@@ -85,6 +86,8 @@ class ScreenshotCapture:
 		self.pipTimer.callback.append(self.pipTimedOut)
 		self.waitTimer = eTimer()
 		self.waitTimer.callback.append(self.stopWaiting)
+		self.messageTimer = eTimer()
+		self.messageTimer.callback.append(self.closeMessage)
 		self.watchdog = eTimer()
 		self.watchdog.callback.append(self.timedOut)
 
@@ -103,7 +106,7 @@ class ScreenshotCapture:
 			(settings.buttonpip, MODE_PIP),
 			(settings.buttonrecord, MODE_RECORD)
 		):
-			if button.value == key:
+			if button.value == key and (mode != MODE_LCD or settings.frontdisplay.value):  # Settings of another receiver can still hold this button.
 				return mode
 		return None
 
@@ -176,6 +179,9 @@ class ScreenshotCapture:
 		if self.feedback:
 			self.feedback.wipe()
 			minDelay = max(minDelay, HIDE_DELAY)
+		if self.message:
+			self.closeMessage()
+			minDelay = max(minDelay, HIDE_DELAY)
 		delay = max(settings.delay.value * 1000, minDelay)
 		if delay:
 			self.timer.start(delay, True)
@@ -197,7 +203,7 @@ class ScreenshotCapture:
 			folder, job["replaced"] = writableFolder()
 		except OSError as err:
 			print(f"[ShootYourScreen] No writable folder: {err}")
-			self.failed(_("Sorry, your device for screenshots is not writeable.\n\nPlease choose another one."))
+			self.failed(_("The selected drive is missing, full or write protected."))
 			return
 		job["window"] = self.windowArea() if mode == MODE_OSD and settings.cropwindow.value else None
 		extension = ".png" if mode == MODE_LCD else EXTENSIONS[settings.pictureformat.value]
@@ -405,7 +411,7 @@ class ScreenshotCapture:
 	def failed(self, text=None):
 		self.finish()
 		self.closeFeedback()
-		self.showMessage(text or _("Grabbing Screenshot failed !!!"), error=True)
+		self.showMessage(text or _("The screenshot failed."), error=True)
 
 	def savedText(self, path):
 		return _("Screenshot successfully saved as:\n%s") % f"{path} ({sizeText(path)})"
@@ -442,10 +448,22 @@ class ScreenshotCapture:
 				return
 			timeout = "5"
 		show = getattr(self.session, "showError" if error else "showInfo", None)
-		if show and timeout != "0" and not screenLocked():
-			show(text, int(timeout))  # Visible above every screen.
-		else:
+		if timeout == "0" or screenLocked():
 			AddNotification(MessageBox, text, MessageBox.TYPE_ERROR if error else MessageBox.TYPE_INFO, timeout=int(timeout))
+		elif show:
+			show(text, int(timeout))  # Visible above every screen.
+		else:  # OpenViX and others show a notification only after all menus are closed.
+			from .feedback import ScreenshotMessage  # Not needed at the start of enigma2.
+			self.closeMessage()
+			self.message = self.session.instantiateDialog(ScreenshotMessage, text, error)
+			self.message.show()
+			self.messageTimer.start(int(timeout) * 1000, True)
+
+	def closeMessage(self):
+		self.messageTimer.stop()
+		if self.message:
+			message, self.message = self.message, None
+			self.session.deleteDialog(message)
 
 
 screenshotCapture = ScreenshotCapture()

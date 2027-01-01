@@ -1,15 +1,15 @@
 {
   "depends": "",
-  "description": "make Screenshots",
+  "description": "Take screenshots",
   "legacy_setup": {
-    "description": "make Screenshots",
+    "description": "Take screenshots",
     "has_setup_translate": true,
     "name": "enigma2-plugin-extensions-shootyourscreen",
     "package_data": [],
     "package_dir_value": "",
     "packages": [],
     "pkg": "Extensions.ShootYourScreen",
-    "version": "1.3"
+    "version": "1.4"
   },
   "module_dir_name": "ShootYourScreen",
   "package_name": "enigma2-plugin-extensions-shootyourscreen",
@@ -20,5 +20,5 @@
   "target_repo_branch": "main",
   "target_repo_name": "ShootYourScreen",
   "target_repo_url": "git@github.com:oe-alliance-plugins/ShootYourScreen.git",
-  "version": "1.3"
+  "version": "1.4"
 }

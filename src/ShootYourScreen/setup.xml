@@ -7,7 +7,7 @@
 			<item text="Button for video only" description="This button takes a screenshot of the video without any menus.">config.plugins.shootyourscreen.buttonvideo</item>
 			<item text="Button for OSD only" description="This button takes a screenshot of the menus without the video.">config.plugins.shootyourscreen.buttonosd</item>
 			<item text="Button for picture in picture" description="This button takes a screenshot of the small picture when picture in picture is active.">config.plugins.shootyourscreen.buttonpip</item>
-			<item text="Button for the front display" description="This button takes a screenshot of the front display.">config.plugins.shootyourscreen.buttonlcd</item>
+			<item text="Button for the front display" description="This button takes a screenshot of the front display." requires="config.plugins.shootyourscreen.frontdisplay">config.plugins.shootyourscreen.buttonlcd</item>
 			<item text="Button for a video recording" description="This button starts a video recording. Every button for screenshots ends it.">config.plugins.shootyourscreen.buttonrecord</item>
 			<item text="Use a short button press" description="Yes: a short press takes the screenshot and a long press keeps its normal function. No: a long press takes the screenshot. Red, green and yellow always need a long press.">config.plugins.shootyourscreen.switchhelp</item>
 		</if>

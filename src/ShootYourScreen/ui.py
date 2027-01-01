@@ -98,14 +98,21 @@ def openMenu(session):
 		title = _("What should be recorded?\nThe button for screenshots or this menu ends the recording.")
 		session.openWithCallback(lambda choice: choice and screenRecorder.toggle(choice[1], MENU_CLOSE_DELAY), ChoiceBox, title=title, list=choices)
 
+	def about():
+		from .about import ShootYourScreenAbout  # Only loaded when it is opened.
+		session.open(ShootYourScreenAbout)
+
 	if screenRecorder.active:
 		screenRecorder.toggle()
 		return
 	choices = [
 		(_("Screenshot of OSD and video"), capture(MODE_ALL)),
 		(_("Screenshot of the video"), capture(MODE_VIDEO)),
-		(_("Screenshot of the OSD"), capture(MODE_OSD)),
-		(_("Screenshot of the front display"), capture(MODE_LCD)),
+		(_("Screenshot of the OSD"), capture(MODE_OSD))
+	]
+	if settings.frontdisplay.value:
+		choices.append((_("Screenshot of the front display"), capture(MODE_LCD)))
+	choices += [
 		(_("Screenshot in %d seconds, for example of the teletext") % TELETEXT_DELAY, capture(MODE_ALL, TELETEXT_DELAY * 1000)),
 		(_("Screenshot with the next press of a button"), screenshotCapture.waitForButton)
 	]
@@ -114,4 +121,5 @@ def openMenu(session):
 	choices.append((_("Record a video"), record))
 	choices.append((_("Show screenshots"), lambda: session.open(ScreenshotGallery)))
 	choices.append((_("Settings"), lambda: session.open(ShootYourScreenSetup)))
+	choices.append((_("Info"), about))
 	session.openWithCallback(selected, ChoiceBox, title="ShootYourScreen", list=choices)
