@@ -103,7 +103,7 @@ class ScreenshotCapture:
 			(settings.buttonpip, MODE_PIP),
 			(settings.buttonrecord, MODE_RECORD)
 		):
-			if button.value == key:
+			if button.value == key and (mode != MODE_LCD or settings.frontdisplay.value):  # Settings of another receiver can still hold this button.
 				return mode
 		return None
 

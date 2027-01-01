@@ -104,8 +104,11 @@ def openMenu(session):
 	choices = [
 		(_("Screenshot of OSD and video"), capture(MODE_ALL)),
 		(_("Screenshot of the video"), capture(MODE_VIDEO)),
-		(_("Screenshot of the OSD"), capture(MODE_OSD)),
-		(_("Screenshot of the front display"), capture(MODE_LCD)),
+		(_("Screenshot of the OSD"), capture(MODE_OSD))
+	]
+	if settings.frontdisplay.value:
+		choices.append((_("Screenshot of the front display"), capture(MODE_LCD)))
+	choices += [
 		(_("Screenshot in %d seconds, for example of the teletext") % TELETEXT_DELAY, capture(MODE_ALL, TELETEXT_DELAY * 1000)),
 		(_("Screenshot with the next press of a button"), screenshotCapture.waitForButton)
 	]

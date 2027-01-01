@@ -1,8 +1,9 @@
 from os import W_OK, access, makedirs, statvfs
 from os.path import isdir, ismount, join, realpath
 
-from Components.config import ConfigDirectory, ConfigEnableDisable, ConfigInteger, ConfigLocations, ConfigSelection, ConfigSubsection, ConfigText, ConfigYesNo, choicesList, config
+from Components.config import ConfigBoolean, ConfigDirectory, ConfigEnableDisable, ConfigInteger, ConfigLocations, ConfigSelection, ConfigSubsection, ConfigText, ConfigYesNo, NoSave, choicesList, config
 from Components.Harddisk import harddiskmanager
+from Components.SystemInfo import SystemInfo
 from keyids import KEYIDS
 
 from . import _
@@ -55,6 +56,17 @@ BLOCKED_BUTTONS = (  # They are needed everywhere, or enigma2 already uses them 
 	*range(2, 12),  # Numbers
 	104, 109, 114, 115, 402, 403  # Page, volume and channel
 )
+
+
+def hasFrontDisplay():
+	"""Only a graphical front display holds a picture that can be captured.
+
+	Summary screens are also drawn for 7 segment displays and for receivers without any display,
+	so BoxInfo has to tell whether the display is real.
+	"""
+	if SystemInfo.get("7segment", False) or SystemInfo.get("displaytype", "") in ("7segment", "textlcd"):
+		return False
+	return bool(SystemInfo.get("Display", SystemInfo.get("FrontpanelDisplay", True)))
 
 
 def buttonName(key):
@@ -166,6 +178,7 @@ settings.buttonosd = ConfigButton(default=NO_BUTTON)
 settings.buttonlcd = ConfigButton(default=NO_BUTTON)
 settings.buttonpip = ConfigButton(default=NO_BUTTON)
 settings.buttonrecord = ConfigButton(default=NO_BUTTON)
+settings.frontdisplay = NoSave(ConfigBoolean(default=hasFrontDisplay()))  # No setting, setup.xml needs it for the button of the front display.
 settings.recordmode = ConfigSelection(default="all", choices=[("all", _("OSD + Video")), ("tv", _("Video")), ("osd", _("OSD"))])
 settings.recordlength = ConfigSelection(default="10", choices=[(str(minutes), _("%d minutes") % minutes) for minutes in (5, 10, 30, 60)])
 settings.extensions = ConfigYesNo(default=False)
