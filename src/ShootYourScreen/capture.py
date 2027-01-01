@@ -77,6 +77,7 @@ class ScreenshotCapture:
 		self.job = None
 		self.container = None
 		self.feedback = None
+		self.message = None
 		self.timer = eTimer()
 		self.timer.callback.append(self.grab)
 		self.lcdTimer = eTimer()
@@ -85,6 +86,8 @@ class ScreenshotCapture:
 		self.pipTimer.callback.append(self.pipTimedOut)
 		self.waitTimer = eTimer()
 		self.waitTimer.callback.append(self.stopWaiting)
+		self.messageTimer = eTimer()
+		self.messageTimer.callback.append(self.closeMessage)
 		self.watchdog = eTimer()
 		self.watchdog.callback.append(self.timedOut)
 
@@ -175,6 +178,9 @@ class ScreenshotCapture:
 		self.watchdog.start((settings.delay.value + TIMEOUT) * 1000, True)
 		if self.feedback:
 			self.feedback.wipe()
+			minDelay = max(minDelay, HIDE_DELAY)
+		if self.message:
+			self.closeMessage()
 			minDelay = max(minDelay, HIDE_DELAY)
 		delay = max(settings.delay.value * 1000, minDelay)
 		if delay:
@@ -442,10 +448,22 @@ class ScreenshotCapture:
 				return
 			timeout = "5"
 		show = getattr(self.session, "showError" if error else "showInfo", None)
-		if show and timeout != "0" and not screenLocked():
-			show(text, int(timeout))  # Visible above every screen.
-		else:
+		if timeout == "0" or screenLocked():
 			AddNotification(MessageBox, text, MessageBox.TYPE_ERROR if error else MessageBox.TYPE_INFO, timeout=int(timeout))
+		elif show:
+			show(text, int(timeout))  # Visible above every screen.
+		else:  # OpenViX and others show a notification only after all menus are closed.
+			from .feedback import ScreenshotMessage  # Not needed at the start of enigma2.
+			self.closeMessage()
+			self.message = self.session.instantiateDialog(ScreenshotMessage, text, error)
+			self.message.show()
+			self.messageTimer.start(int(timeout) * 1000, True)
+
+	def closeMessage(self):
+		self.messageTimer.stop()
+		if self.message:
+			message, self.message = self.message, None
+			self.session.deleteDialog(message)
 
 
 screenshotCapture = ScreenshotCapture()

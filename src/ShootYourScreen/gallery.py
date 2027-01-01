@@ -351,7 +351,7 @@ class ScreenshotGallery(Screen, HelpableScreen, PictureView):
 		if not ui:
 			self.session.openWithCallback(lambda *args: self.reload(), ScreenshotViewer, self.current())
 			return None
-		return self.session.openWithCallback(self.playerClosed, getattr(ui, name), self.pictureEntries(), index, dirname(self.current()))
+		return self.session.openWithCallback(self.playerClosed, getattr(ui, name), self.pictureEntries(), index, "")  # OpenViX and openHDF put the path in front of the entries.
 
 	def startSlideshow(self):
 		player = self.openPlayer("Pic_Full_View")

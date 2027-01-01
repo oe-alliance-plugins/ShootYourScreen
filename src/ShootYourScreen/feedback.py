@@ -131,3 +131,30 @@ class ScreenshotFeedback(Screen, PictureView):
 	def place(self, x, y, width, height):
 		self.instance.move(ePoint(x, y))
 		self.instance.resize(eSize(width, height))
+
+
+class ScreenshotMessage(Screen):
+	"""A message for images without showInfo() of the session. The screen is only shown, so all keys keep working."""
+
+	skin = """
+	<screen name="ScreenshotMessage" position="240,500" size="800,200" flags="wfNoBorder" backgroundColor="#00ffffff" zPosition="100">
+		<widget name="text" position="2,2" size="796,196" font="Regular;22" foregroundColor="#00ffffff" backgroundColor="#00000000" halign="center" valign="center" />
+	</screen>"""
+
+	def __init__(self, session, text, error):
+		self.skin = scaledSkin(self.skin)
+		Screen.__init__(self, session)
+		self["text"] = Label(text)
+		self.error = error
+		self.onLayoutFinish.append(self.layoutFinished)
+
+	def layoutFinished(self):
+		"""Fit the height to the text, the lower edge stays where it is."""
+		label, position, size = self["text"].instance, self.instance.position(), self.instance.size()
+		border = label.position().x()
+		height = min(size.height(), label.calculateSize().height() + 14 * border)
+		label.resize(eSize(size.width() - 2 * border, height - 2 * border))
+		self.instance.move(ePoint(position.x(), position.y() + size.height() - height))
+		self.instance.resize(eSize(size.width(), height))
+		if self.error:
+			self.instance.setBackgroundColor(gRGB(0x00FF4040))
