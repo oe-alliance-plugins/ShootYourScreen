@@ -1,12 +1,13 @@
 from os import listdir, remove
 from os.path import exists, getmtime, getsize, join
 from re import compile as compilePattern, escape, sub
+from twisted.internet import reactor
 
 from enigma import eRCInput, getDesktop
-from twisted.internet import reactor
 
 from . import _
 
+GRAB = "/usr/bin/grab"
 PNG_END = b"IEND\xaeB`\x82"
 JPEG_END = b"\xff\xd9"
 

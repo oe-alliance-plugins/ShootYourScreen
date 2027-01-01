@@ -41,11 +41,11 @@ def autostart(reason, **kwargs):
 def Plugins(**kwargs):
 	descriptors = [
 		PluginDescriptor(where=PluginDescriptor.WHERE_SESSIONSTART, fnc=autostart),
-		PluginDescriptor(name="ShootYourScreen", description=_("make Screenshots"), where=PluginDescriptor.WHERE_PLUGINMENU, icon="shootyourscreen.png", fnc=openMenu)
+		PluginDescriptor(name="ShootYourScreen", description=_("Take screenshots"), where=PluginDescriptor.WHERE_PLUGINMENU, icon="shootyourscreen.png", fnc=openMenu)
 	]
 	if hasattr(PluginDescriptor, "WHERE_BUTTONSETUP"):  # Not available in openHDF.
-		descriptors.append(PluginDescriptor(name=_("Take a screenshot"), description=_("make Screenshots"), where=PluginDescriptor.WHERE_BUTTONSETUP, fnc=takeScreenshot))
-		descriptors.append(PluginDescriptor(name=_("Show screenshots"), description=_("make Screenshots"), where=PluginDescriptor.WHERE_BUTTONSETUP, fnc=openGallery))
+		descriptors.append(PluginDescriptor(name=_("Take a screenshot"), description=_("Take screenshots"), where=PluginDescriptor.WHERE_BUTTONSETUP, fnc=takeScreenshot))
+		descriptors.append(PluginDescriptor(name=_("Show screenshots"), description=_("Take screenshots"), where=PluginDescriptor.WHERE_BUTTONSETUP, fnc=openGallery))
 	if settings.extensions.value:
-		descriptors.append(PluginDescriptor(name="ShootYourScreen", description=_("make Screenshots"), where=PluginDescriptor.WHERE_EXTENSIONSMENU, fnc=openMenu))
+		descriptors.append(PluginDescriptor(name="ShootYourScreen", description=_("Take screenshots"), where=PluginDescriptor.WHERE_EXTENSIONSMENU, fnc=openMenu))
 	return descriptors

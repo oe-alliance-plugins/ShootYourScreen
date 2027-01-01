@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ShootYourScreen\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 09:21+0100\n"
+"POT-Creation-Date: 2027-01-01 22:18+0100\n"
 "PO-Revision-Date: 2015-05-28 22:10+0100\n"
 "Last-Translator: smokey\n"
 "Language-Team: Dutch\n"
@@ -34,6 +34,9 @@ msgstr ""
 msgid "AV"
 msgstr ""
 
+msgid "About ShootYourScreen"
+msgstr ""
+
 msgid "Add black bars at the top and bottom. This only works for pictures with a width of up to 1350 pixels."
 msgstr ""
 
@@ -60,6 +63,9 @@ msgstr ""
 
 msgid "Audio"
 msgstr "Audio"
+
+msgid "Author"
+msgstr ""
 
 msgid "Blacken the frame"
 msgstr ""
@@ -109,6 +115,9 @@ msgstr ""
 msgid "Channel"
 msgstr ""
 
+msgid "Close"
+msgstr ""
+
 msgid "Close the list"
 msgstr ""
 
@@ -155,6 +164,9 @@ msgid ""
 "%s"
 msgstr ""
 
+msgid "Display type"
+msgstr ""
+
 msgid "Draw a red border"
 msgstr ""
 
@@ -194,8 +206,11 @@ msgstr ""
 msgid "Format for screenshots"
 msgstr "Screenshot formaat"
 
-msgid "Grabbing Screenshot failed !!!"
-msgstr "Screenshot is mislukt !!!"
+msgid "Free space"
+msgstr ""
+
+msgid "Front display can be captured"
+msgstr ""
 
 msgid "Green"
 msgstr "Groen"
@@ -207,6 +222,9 @@ msgid "Higher values give better pictures and larger files."
 msgstr ""
 
 msgid "How long the message about the saved file is shown. Errors are always shown."
+msgstr ""
+
+msgid "Image"
 msgstr ""
 
 msgid "Info"
@@ -222,6 +240,9 @@ msgid "Keep the picture"
 msgstr ""
 
 msgid "Largest number of screenshots"
+msgstr ""
+
+msgid "License"
 msgstr ""
 
 msgid "List"
@@ -245,6 +266,12 @@ msgstr ""
 msgid "Media"
 msgstr ""
 
+msgid "Model"
+msgstr ""
+
+msgid "Move down a screen"
+msgstr ""
+
 msgid "Move frame"
 msgstr ""
 
@@ -252,6 +279,9 @@ msgid "Move the frame or change its size"
 msgstr ""
 
 msgid "Move the frame or change its size in large steps"
+msgstr ""
+
+msgid "Move up a screen"
 msgstr ""
 
 msgid "Mute"
@@ -337,6 +367,9 @@ msgid "Radio"
 msgstr "Radio"
 
 msgid "Really close without saving the changes?"
+msgstr ""
+
+msgid "Receiver"
 msgstr ""
 
 msgid "Record"
@@ -468,14 +501,8 @@ msgstr "Skin resolutie"
 msgid "Smooth scaling"
 msgstr ""
 
-msgid ""
-"Sorry, your device for screenshots is not writeable.\n"
-"\n"
-"Please choose another one."
+msgid "Source code"
 msgstr ""
-"Sorry, de opslag lokatie voor screenshots is niet beschrijfbaar.\n"
-"\n"
-"Kies een andere opslag lokatie."
 
 msgid "Start of the file name"
 msgstr ""
@@ -490,6 +517,9 @@ msgid "TV"
 msgstr "TV"
 
 msgid "Take a screenshot"
+msgstr ""
+
+msgid "Take screenshots"
 msgstr ""
 
 msgid "Take screenshots with the buttons selected below. The menu of the plugin works without them."
@@ -512,6 +542,9 @@ msgid "The channel can't be recorded."
 msgstr ""
 
 msgid "The channel was changed."
+msgstr ""
+
+msgid "The drive is missing, screenshots are saved in /tmp."
 msgstr ""
 
 msgid "The file can't be deleted."
@@ -558,6 +591,9 @@ msgstr ""
 
 msgid "The recording has ended. The video is now being created, this takes longer than the recording."
 msgstr ""
+
+msgid "The screenshot failed."
+msgstr "Screenshot is mislukt !!!"
 
 msgid "The selected drive is missing, full or write protected."
 msgstr ""
@@ -632,6 +668,9 @@ msgstr ""
 msgid "Use the slower bicubic scaling for a better picture when the size is changed."
 msgstr ""
 
+msgid "Version"
+msgstr ""
+
 msgid "Video"
 msgstr ""
 
@@ -679,10 +718,16 @@ msgstr "Geel"
 msgid "Yes: a short press takes the screenshot and a long press keeps its normal function. No: a long press takes the screenshot. Red, green and yellow always need a long press."
 msgstr ""
 
+msgid "available"
+msgstr ""
+
 msgid "jpg is small and fast, png has no loss of quality, bmp is not compressed."
 msgstr ""
 
-msgid "make Screenshots"
+msgid "missing"
+msgstr ""
+
+msgid "no"
 msgstr ""
 
 msgid "no message"
@@ -690,3 +735,6 @@ msgstr "geen bericht"
 
 msgid "no timeout"
 msgstr "geen Timeout"
+
+msgid "yes"
+msgstr ""

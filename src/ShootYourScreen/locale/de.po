@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 09:21+0100\n"
+"POT-Creation-Date: 2027-01-01 22:18+0100\n"
 "PO-Revision-Date: 2012-08-05 13:26+0100\n"
 "Last-Translator: plnick\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -38,6 +38,9 @@ msgstr "Eine Datei mit diesem Namen gibt es schon."
 msgid "AV"
 msgstr "AV"
 
+msgid "About ShootYourScreen"
+msgstr "Über ShootYourScreen"
+
 msgid "Add black bars at the top and bottom. This only works for pictures with a width of up to 1350 pixels."
 msgstr "Fügt oben und unten schwarze Balken hinzu. Das geht nur bei Bildern mit einer Breite von höchstens 1350 Pixeln."
 
@@ -64,6 +67,9 @@ msgstr "Pfeiltasten und 2/4/6/8 verschieben den Rahmen"
 
 msgid "Audio"
 msgstr "Audio"
+
+msgid "Author"
+msgstr "Autor"
 
 msgid "Blacken the frame"
 msgstr "Rahmen schwärzen"
@@ -113,6 +119,9 @@ msgstr "Qualität des jpg-Bildes ändern"
 msgid "Channel"
 msgstr "Sender"
 
+msgid "Close"
+msgstr "Schließen"
+
 msgid "Close the list"
 msgstr "Liste schließen"
 
@@ -161,6 +170,9 @@ msgstr ""
 "Diese Datei löschen?\n"
 "%s"
 
+msgid "Display type"
+msgstr "Display-Typ"
+
 msgid "Draw a red border"
 msgstr "Roten Rand zeichnen"
 
@@ -200,8 +212,11 @@ msgstr "Name des Ordners"
 msgid "Format for screenshots"
 msgstr "Bildformat der Screenshots"
 
-msgid "Grabbing Screenshot failed !!!"
-msgstr "Der Screenshot ist fehlgeschlagen!"
+msgid "Free space"
+msgstr "Freier Speicherplatz"
+
+msgid "Front display can be captured"
+msgstr "Frontdisplay aufnehmbar"
 
 msgid "Green"
 msgstr "Grün"
@@ -214,6 +229,9 @@ msgstr "Höhere Werte ergeben bessere Bilder und größere Dateien."
 
 msgid "How long the message about the saved file is shown. Errors are always shown."
 msgstr "Legt fest, wie lange die Meldung über die gespeicherte Datei angezeigt wird. Fehler werden immer angezeigt."
+
+msgid "Image"
+msgstr "Image"
 
 msgid "Info"
 msgstr "Info"
@@ -229,6 +247,9 @@ msgstr "Bild behalten"
 
 msgid "Largest number of screenshots"
 msgstr "Höchstzahl an Screenshots"
+
+msgid "License"
+msgstr "Lizenz"
 
 msgid "List"
 msgstr "Liste"
@@ -251,6 +272,12 @@ msgstr "Bild markieren oder Markierung entfernen"
 msgid "Media"
 msgstr "Media"
 
+msgid "Model"
+msgstr "Modell"
+
+msgid "Move down a screen"
+msgstr "Eine Seite nach unten"
+
 msgid "Move frame"
 msgstr "Rahmen bewegen"
 
@@ -259,6 +286,9 @@ msgstr "Rahmen verschieben oder seine Größe ändern"
 
 msgid "Move the frame or change its size in large steps"
 msgstr "Rahmen in großen Schritten verschieben oder seine Größe ändern"
+
+msgid "Move up a screen"
+msgstr "Eine Seite nach oben"
 
 msgid "Mute"
 msgstr "Stumm"
@@ -347,6 +377,9 @@ msgstr "Radio"
 
 msgid "Really close without saving the changes?"
 msgstr "Wirklich schließen, ohne die Änderungen zu speichern?"
+
+msgid "Receiver"
+msgstr "Receiver"
 
 msgid "Record"
 msgstr "Aufnahme"
@@ -477,14 +510,8 @@ msgstr "Skin-Auflösung"
 msgid "Smooth scaling"
 msgstr "Weiche Skalierung"
 
-msgid ""
-"Sorry, your device for screenshots is not writeable.\n"
-"\n"
-"Please choose another one."
-msgstr ""
-"Der Speicherort für die Screenshots ist nicht beschreibbar.\n"
-"\n"
-"Bitte einen anderen Speicherort auswählen."
+msgid "Source code"
+msgstr "Quellcode"
 
 msgid "Start of the file name"
 msgstr "Anfang des Dateinamens"
@@ -500,6 +527,9 @@ msgstr "TV"
 
 msgid "Take a screenshot"
 msgstr "Screenshot aufnehmen"
+
+msgid "Take screenshots"
+msgstr "Screenshots erstellen"
 
 msgid "Take screenshots with the buttons selected below. The menu of the plugin works without them."
 msgstr "Nimmt Screenshots mit den unten gewählten Tasten auf. Das Menü des Plugins funktioniert auch ohne sie."
@@ -525,6 +555,9 @@ msgstr "Der Sender kann nicht aufgenommen werden."
 
 msgid "The channel was changed."
 msgstr "Der Sender wurde gewechselt."
+
+msgid "The drive is missing, screenshots are saved in /tmp."
+msgstr "Das Laufwerk fehlt, Screenshots werden in /tmp gespeichert."
 
 msgid "The file can't be deleted."
 msgstr "Die Datei kann nicht gelöscht werden."
@@ -578,6 +611,9 @@ msgstr "Die Aufnahme endet nach dieser Zeit."
 
 msgid "The recording has ended. The video is now being created, this takes longer than the recording."
 msgstr "Die Aufnahme ist beendet. Das Video wird jetzt erstellt, das dauert länger als die Aufnahme."
+
+msgid "The screenshot failed."
+msgstr "Der Screenshot ist fehlgeschlagen."
 
 msgid "The selected drive is missing, full or write protected."
 msgstr "Das gewählte Laufwerk fehlt, ist voll oder schreibgeschützt."
@@ -657,6 +693,9 @@ msgstr "Kurzen Tastendruck verwenden"
 msgid "Use the slower bicubic scaling for a better picture when the size is changed."
 msgstr "Verwendet beim Ändern der Größe die langsamere bikubische Skalierung für ein besseres Bild."
 
+msgid "Version"
+msgstr "Version"
+
 msgid "Video"
 msgstr "Video"
 
@@ -708,14 +747,23 @@ msgstr "Gelb"
 msgid "Yes: a short press takes the screenshot and a long press keeps its normal function. No: a long press takes the screenshot. Red, green and yellow always need a long press."
 msgstr "Ja: Ein kurzer Druck nimmt den Screenshot auf, ein langer Druck behält seine normale Funktion. Nein: Ein langer Druck nimmt den Screenshot auf. Rot, Grün und Gelb brauchen immer einen langen Druck."
 
+msgid "available"
+msgstr "vorhanden"
+
 msgid "jpg is small and fast, png has no loss of quality, bmp is not compressed."
 msgstr "jpg ist klein und schnell, png hat keinen Qualitätsverlust, bmp ist nicht komprimiert."
 
-msgid "make Screenshots"
-msgstr "Screenshots erstellen"
+msgid "missing"
+msgstr "fehlt"
+
+msgid "no"
+msgstr "nein"
 
 msgid "no message"
 msgstr "keine Meldung"
 
 msgid "no timeout"
 msgstr "kein Zeitlimit"
+
+msgid "yes"
+msgstr "ja"

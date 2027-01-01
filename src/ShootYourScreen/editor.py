@@ -1,4 +1,5 @@
 from os.path import basename, dirname, exists, splitext
+
 from enigma import ePoint, eSize
 
 from Components.ActionMap import HelpableActionMap, HelpableNumberActionMap

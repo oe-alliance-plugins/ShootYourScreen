@@ -9,7 +9,7 @@ with open('ShootYourScreen/__init__.py', encoding='utf-8') as file:
 
 setup(name='enigma2-plugin-extensions-shootyourscreen',
        version=version,
-       description='make Screenshots',
+       description='Take screenshots',
        package_dir={pkg: 'ShootYourScreen'},
        packages=[pkg],
        package_data={pkg: ['*.png', '*.xml', 'locale/*/LC_MESSAGES/*.mo']},

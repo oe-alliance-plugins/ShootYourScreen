@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ShootYourScreen\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 09:21+0100\n"
+"POT-Creation-Date: 2027-01-01 22:18+0100\n"
 "PO-Revision-Date: 2026-12-23 17:17+0100\n"
 "Last-Translator: Milan Koljanin <lane58@gmail.com>\n"
 "Language-Team: \n"
@@ -39,6 +39,9 @@ msgstr "Fajl sa ovim imenom već postoji."
 msgid "AV"
 msgstr "AV"
 
+msgid "About ShootYourScreen"
+msgstr ""
+
 msgid "Add black bars at the top and bottom. This only works for pictures with a width of up to 1350 pixels."
 msgstr "Dodaj crne trake na vrhu i dnu. Ovo radi samo za slike širine do 1350 piksela."
 
@@ -65,6 +68,9 @@ msgstr "Strelice i 2/4/6/8 pomeraju okvir"
 
 msgid "Audio"
 msgstr "Audio"
+
+msgid "Author"
+msgstr ""
 
 msgid "Blacken the frame"
 msgstr "Zatamni okvir"
@@ -114,6 +120,9 @@ msgstr "Promeni kvalitet jpg slike"
 msgid "Channel"
 msgstr "Kanal"
 
+msgid "Close"
+msgstr ""
+
 msgid "Close the list"
 msgstr "Zatvori listu"
 
@@ -162,6 +171,9 @@ msgstr ""
 "Da li da obrišem ovaj fajl?\n"
 "%s"
 
+msgid "Display type"
+msgstr ""
+
 msgid "Draw a red border"
 msgstr "Nacrtaj crvenu ivicu"
 
@@ -201,8 +213,11 @@ msgstr "Ime fascikle"
 msgid "Format for screenshots"
 msgstr "Format za snimke ekrana"
 
-msgid "Grabbing Screenshot failed !!!"
-msgstr "Snimanje ekrana nije uspelo !!!"
+msgid "Free space"
+msgstr ""
+
+msgid "Front display can be captured"
+msgstr ""
 
 msgid "Green"
 msgstr "Zelena"
@@ -215,6 +230,9 @@ msgstr "Više vrednosti daju bolje slike i veće fajlove."
 
 msgid "How long the message about the saved file is shown. Errors are always shown."
 msgstr "Koliko dugo se prikazuje poruka o sačuvanoj datoteci. Greške se uvek prikazuju."
+
+msgid "Image"
+msgstr ""
 
 msgid "Info"
 msgstr "Info"
@@ -230,6 +248,9 @@ msgstr "Zadrži sliku"
 
 msgid "Largest number of screenshots"
 msgstr "Najveći broj snimaka ekrana"
+
+msgid "License"
+msgstr ""
 
 msgid "List"
 msgstr "Lista"
@@ -252,6 +273,12 @@ msgstr "Označi ili odznači sliku"
 msgid "Media"
 msgstr "Mediji"
 
+msgid "Model"
+msgstr ""
+
+msgid "Move down a screen"
+msgstr ""
+
 msgid "Move frame"
 msgstr "Pomeri okvir"
 
@@ -260,6 +287,9 @@ msgstr "Pomeri okvir ili promeni njegovu veličinu"
 
 msgid "Move the frame or change its size in large steps"
 msgstr "Pomeri okvir ili promeni njegovu veličinu u velikim koracima"
+
+msgid "Move up a screen"
+msgstr ""
 
 msgid "Mute"
 msgstr "Isključi zvuk"
@@ -348,6 +378,9 @@ msgstr "Radio"
 
 msgid "Really close without saving the changes?"
 msgstr "Zaista zatvoriti bez čuvanja izmena?"
+
+msgid "Receiver"
+msgstr ""
 
 msgid "Record"
 msgstr "Snimanje"
@@ -478,14 +511,8 @@ msgstr "Rezolucija skina"
 msgid "Smooth scaling"
 msgstr "Glatko skaliranje"
 
-msgid ""
-"Sorry, your device for screenshots is not writeable.\n"
-"\n"
-"Please choose another one."
+msgid "Source code"
 msgstr ""
-"Žao nam je, tvoj uređaj za snimke ekrana nije moguće pisati.\n"
-"\n"
-"Molim te, izaberi neki drugi."
 
 msgid "Start of the file name"
 msgstr "Početak imena fajla"
@@ -501,6 +528,9 @@ msgstr "TV"
 
 msgid "Take a screenshot"
 msgstr "Napravite snimak ekrana"
+
+msgid "Take screenshots"
+msgstr "napravi Snimak ekrana"
 
 msgid "Take screenshots with the buttons selected below. The menu of the plugin works without them."
 msgstr "Napravite snimke ekrana sa dugmadima odabranim ispod. Meni plugina radi i bez njih."
@@ -526,6 +556,9 @@ msgstr "Ne može se snimiti kanal."
 
 msgid "The channel was changed."
 msgstr "Kanal je promenjen."
+
+msgid "The drive is missing, screenshots are saved in /tmp."
+msgstr ""
 
 msgid "The file can't be deleted."
 msgstr "Fajl ne može da se obriše."
@@ -579,6 +612,9 @@ msgstr "Snimanje se završava nakon ovog vremena."
 
 msgid "The recording has ended. The video is now being created, this takes longer than the recording."
 msgstr "Snimanje je završeno. Video se sada pravi, to traje duže nego samo snimanje."
+
+msgid "The screenshot failed."
+msgstr "Snimanje ekrana nije uspelo !!!"
 
 msgid "The selected drive is missing, full or write protected."
 msgstr "Odabrani disk nedostaje, pun je ili zaštićen od pisanja."
@@ -658,6 +694,9 @@ msgstr "Samo kratko pritisni dugme"
 msgid "Use the slower bicubic scaling for a better picture when the size is changed."
 msgstr "Koristi sporiju bikubno skaliranje za bolju sliku kada se menja veličina."
 
+msgid "Version"
+msgstr ""
+
 msgid "Video"
 msgstr "Video"
 
@@ -709,14 +748,23 @@ msgstr "Žuta"
 msgid "Yes: a short press takes the screenshot and a long press keeps its normal function. No: a long press takes the screenshot. Red, green and yellow always need a long press."
 msgstr "Da: kratko pritiskanje pravi snimak ekrana, a dugo zadržavanje zadržava normalnu funkciju. Ne: dugo pritiskanje pravi snimak ekrana. Crveno, zeleno i žuto uvek zahtevaju dugo pritiskanje."
 
+msgid "available"
+msgstr ""
+
 msgid "jpg is small and fast, png has no loss of quality, bmp is not compressed."
 msgstr "jpg je mali i brz, png nema gubitak kvaliteta, bmp nije kompresovan."
 
-msgid "make Screenshots"
-msgstr "napravi Snimak ekrana"
+msgid "missing"
+msgstr ""
+
+msgid "no"
+msgstr ""
 
 msgid "no message"
 msgstr "bez poruke"
 
 msgid "no timeout"
 msgstr "bez prekida"
+
+msgid "yes"
+msgstr ""

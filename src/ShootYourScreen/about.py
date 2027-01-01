@@ -10,10 +10,9 @@ from Screens.HelpMenu import HelpableScreen
 from Screens.Screen import Screen
 
 from . import _, __version__
-from .capture import GRAB
 from .pip import FFMPEG
 from .settings import FALLBACK_PATH, isMounted, screenshotFolder, settings
-from .tools import scaledSkin
+from .tools import GRAB, scaledSkin
 
 
 class ShootYourScreenAbout(Screen, HelpableScreen):  # Looks like the information screens of the skin.

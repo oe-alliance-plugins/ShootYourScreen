@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: e2openplugin-ShootYourScreen\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 09:21+0100\n"
+"POT-Creation-Date: 2027-01-01 22:18+0100\n"
 "PO-Revision-Date: 2014-12-31 00:09+0100\n"
 "Last-Translator: soupalonion <sabrosa@free.fr>\n"
 "Language-Team: french\n"
@@ -42,6 +42,9 @@ msgstr ""
 msgid "AV"
 msgstr ""
 
+msgid "About ShootYourScreen"
+msgstr ""
+
 msgid "Add black bars at the top and bottom. This only works for pictures with a width of up to 1350 pixels."
 msgstr ""
 
@@ -67,6 +70,9 @@ msgid "Arrow keys and 2/4/6/8 move the frame"
 msgstr ""
 
 msgid "Audio"
+msgstr ""
+
+msgid "Author"
 msgstr ""
 
 msgid "Blacken the frame"
@@ -117,6 +123,9 @@ msgstr ""
 msgid "Channel"
 msgstr ""
 
+msgid "Close"
+msgstr ""
+
 msgid "Close the list"
 msgstr ""
 
@@ -163,6 +172,9 @@ msgid ""
 "%s"
 msgstr ""
 
+msgid "Display type"
+msgstr ""
+
 msgid "Draw a red border"
 msgstr ""
 
@@ -202,8 +214,11 @@ msgstr ""
 msgid "Format for screenshots"
 msgstr "Format d'image des captures d'écran"
 
-msgid "Grabbing Screenshot failed !!!"
-msgstr "La capture d'écran a échoué !!!"
+msgid "Free space"
+msgstr ""
+
+msgid "Front display can be captured"
+msgstr ""
 
 msgid "Green"
 msgstr ""
@@ -215,6 +230,9 @@ msgid "Higher values give better pictures and larger files."
 msgstr ""
 
 msgid "How long the message about the saved file is shown. Errors are always shown."
+msgstr ""
+
+msgid "Image"
 msgstr ""
 
 msgid "Info"
@@ -230,6 +248,9 @@ msgid "Keep the picture"
 msgstr ""
 
 msgid "Largest number of screenshots"
+msgstr ""
+
+msgid "License"
 msgstr ""
 
 msgid "List"
@@ -253,6 +274,12 @@ msgstr ""
 msgid "Media"
 msgstr ""
 
+msgid "Model"
+msgstr ""
+
+msgid "Move down a screen"
+msgstr ""
+
 msgid "Move frame"
 msgstr ""
 
@@ -260,6 +287,9 @@ msgid "Move the frame or change its size"
 msgstr ""
 
 msgid "Move the frame or change its size in large steps"
+msgstr ""
+
+msgid "Move up a screen"
 msgstr ""
 
 msgid "Mute"
@@ -345,6 +375,9 @@ msgid "Radio"
 msgstr ""
 
 msgid "Really close without saving the changes?"
+msgstr ""
+
+msgid "Receiver"
 msgstr ""
 
 msgid "Record"
@@ -476,14 +509,8 @@ msgstr "Résolution du thème"
 msgid "Smooth scaling"
 msgstr ""
 
-msgid ""
-"Sorry, your device for screenshots is not writeable.\n"
-"\n"
-"Please choose another one."
+msgid "Source code"
 msgstr ""
-"Désolé, l'emplacement de sauvegarde des captures d'écran n'est pas inscriptible.\n"
-"\n"
-"Veuillez en choisir un autre."
 
 msgid "Start of the file name"
 msgstr ""
@@ -499,6 +526,9 @@ msgstr ""
 
 msgid "Take a screenshot"
 msgstr ""
+
+msgid "Take screenshots"
+msgstr "faire des captures d'écran"
 
 msgid "Take screenshots with the buttons selected below. The menu of the plugin works without them."
 msgstr ""
@@ -520,6 +550,9 @@ msgid "The channel can't be recorded."
 msgstr ""
 
 msgid "The channel was changed."
+msgstr ""
+
+msgid "The drive is missing, screenshots are saved in /tmp."
 msgstr ""
 
 msgid "The file can't be deleted."
@@ -566,6 +599,9 @@ msgstr ""
 
 msgid "The recording has ended. The video is now being created, this takes longer than the recording."
 msgstr ""
+
+msgid "The screenshot failed."
+msgstr "La capture d'écran a échoué !!!"
 
 msgid "The selected drive is missing, full or write protected."
 msgstr ""
@@ -640,6 +676,9 @@ msgstr ""
 msgid "Use the slower bicubic scaling for a better picture when the size is changed."
 msgstr ""
 
+msgid "Version"
+msgstr ""
+
 msgid "Video"
 msgstr ""
 
@@ -687,14 +726,23 @@ msgstr ""
 msgid "Yes: a short press takes the screenshot and a long press keeps its normal function. No: a long press takes the screenshot. Red, green and yellow always need a long press."
 msgstr ""
 
+msgid "available"
+msgstr ""
+
 msgid "jpg is small and fast, png has no loss of quality, bmp is not compressed."
 msgstr ""
 
-msgid "make Screenshots"
-msgstr "faire des captures d'écran"
+msgid "missing"
+msgstr ""
+
+msgid "no"
+msgstr ""
 
 msgid "no message"
 msgstr "pas de message"
 
 msgid "no timeout"
 msgstr "pas de délai"
+
+msgid "yes"
+msgstr ""

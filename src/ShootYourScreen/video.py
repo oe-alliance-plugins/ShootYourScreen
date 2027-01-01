@@ -8,6 +8,7 @@ from os.path import exists, getsize, join
 from shlex import quote
 from shutil import rmtree
 from time import monotonic, time_ns
+
 from enigma import eConsoleAppContainer, eTimer, iServiceInformation
 
 from Components.Label import Label
@@ -16,9 +17,8 @@ from Screens.Screen import Screen
 from . import _
 from .pip import FFMPEG, streamUrl
 from .settings import settings, writableFolder
-from .tools import isComplete, runInThread, scaledSkin, uniquePath
+from .tools import GRAB, isComplete, runInThread, scaledSkin, uniquePath
 
-GRAB = "/usr/bin/grab"
 RECORD_ALL = "all"
 RECORD_TV = "tv"
 RECORD_OSD = "osd"

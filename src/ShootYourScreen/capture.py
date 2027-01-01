@@ -3,19 +3,19 @@ from os.path import basename, dirname, exists
 from shlex import quote
 from shutil import copyfile
 from time import monotonic
+
 from enigma import eActionMap, eConsoleAppContainer, eTimer, getDesktop
 
-from Screens.MessageBox import MessageBox
 from ServiceReference import ServiceReference
+from Screens.MessageBox import MessageBox
 from Tools.Notifications import AddNotification
 
 from . import _
 from .pip import pipArea, pipCommand
 from .settings import LONG_ONLY_BUTTONS, settings, writableFolder
-from .tools import cleanName, isComplete, pillowText, removeFile, removeOldest, runInThread, screenLocked, sizeText, uniquePath
+from .tools import GRAB, cleanName, isComplete, pillowText, removeFile, removeOldest, runInThread, screenLocked, sizeText, uniquePath
 from .video import screenRecorder
 
-GRAB = "/usr/bin/grab"
 LCD_DUMP = "/tmp/lcd.png"  # Written by enigma2.
 EXTENSIONS = {"": ".bmp", "-j": ".jpg", "-p": ".png"}
 MODE_ALL = "all"
@@ -197,7 +197,7 @@ class ScreenshotCapture:
 			folder, job["replaced"] = writableFolder()
 		except OSError as err:
 			print(f"[ShootYourScreen] No writable folder: {err}")
-			self.failed(_("Sorry, your device for screenshots is not writeable.\n\nPlease choose another one."))
+			self.failed(_("The selected drive is missing, full or write protected."))
 			return
 		job["window"] = self.windowArea() if mode == MODE_OSD and settings.cropwindow.value else None
 		extension = ".png" if mode == MODE_LCD else EXTENSIONS[settings.pictureformat.value]
@@ -405,7 +405,7 @@ class ScreenshotCapture:
 	def failed(self, text=None):
 		self.finish()
 		self.closeFeedback()
-		self.showMessage(text or _("Grabbing Screenshot failed !!!"), error=True)
+		self.showMessage(text or _("The screenshot failed."), error=True)
 
 	def savedText(self, path):
 		return _("Screenshot successfully saved as:\n%s") % f"{path} ({sizeText(path)})"
